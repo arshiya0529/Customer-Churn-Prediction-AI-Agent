@@ -143,4 +143,4 @@ Agent Output:
 
 ---
 
-Built as a capstone for Google and Kaggle's 5-Day AI Agents Intensive Vibe Coding Course
+THE PROJECT BY SHAIK.ARSHIYA TABASUM , AI&ML INTERNSHIP
